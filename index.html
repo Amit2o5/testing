@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Index Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display:flex;
+      min-height:100vh;
+      align-items:center;
+      justify-content:center;
+      background: linear-gradient(135deg,#0f172a,#071029);
+      color: #fff;
+      margin:0;
+    }
+    .card {
+      background: rgba(255,255,255,0.04);
+      padding: 28px;
+      border-radius: 12px;
+      text-align:center;
+      box-shadow: 0 6px 20px rgba(2,6,23,0.6);
+      width: 320px;
+    }
+    h1 { margin: 0 0 12px; font-size:20px; color: #ffd166; }
+    p { margin: 0 0 18px; color: #cbd5e1; }
+    button {
+      background: linear-gradient(90deg,#2563eb,#7c3aed);
+      border: none;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 8px;
+      cursor:pointer;
+      font-size:16px;
+    }
+    button:active { transform: translateY(1px); }
+    .link {
+      display:block;
+      margin-top:12px;
+      font-size:14px;
+      color:#a5b4fc;
+      text-decoration:underline;
+      cursor:pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Welcome — Index Page</h1>
+    <p>Click the button below to open the second page.</p>
+
+    <!-- Option A: open page in same tab using JS -->
+    <button id="open-same">Open Page 2 (same tab)</button>
+
+    <!-- Option B: a normal anchor that opens in new tab -->
+    <a class="link" href="file2.html" target="_blank" rel="noopener">Open Page 2 (new tab)</a>
+  </div>
+
+  <script>
+    // Button opens page2.html in the same tab
+    document.getElementById('open-same').addEventListener('click', function () {
+      window.location.href = 'page2.html';
+    });
+
+    // If you want to open in a new tab with JS:
+    // window.open('page2.html', '_blank', 'noopener');
+  </script>
+</body>
+</html>
